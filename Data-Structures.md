@@ -31,15 +31,14 @@ df <- data.frame(number = a, citations = b, family = c)
 df```
 
 resulting;  
-```
+`
   number citations                   family
 1      1        -3        Hackberry Emperor
 2      2        -2 California tortoiseshell
 3      3        -1           Mourning cloak
 4      4         0              Blue morpho
 5      5         1             Painted lady 
-
-```  
+`  
 
 
 
