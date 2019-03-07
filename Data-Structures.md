@@ -14,7 +14,8 @@ b <- -3:1
 c <- c("Hackberry Emperor","California tortoiseshell","Mourning cloak","Blue morpho","Painted lady")
 df <- data.frame(a, b, c)
 df
-```
+``` 
+
 It will result in:
 ```R
    a  b                        c
@@ -28,17 +29,19 @@ It will result in:
 Also we can assign names for these variables:  
 ```R
 df <- data.frame(number = a, citations = b, family = c)
-df```
+df
+``` 
+
 
 resulting;  
-`
+```
   number citations                   family
 1      1        -3        Hackberry Emperor
 2      2        -2 California tortoiseshell
 3      3        -1           Mourning cloak
 4      4         0              Blue morpho
 5      5         1             Painted lady 
-`  
+```   
 
 
 
